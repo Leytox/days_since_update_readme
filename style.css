@@ -1,0 +1,36 @@
+@font-face {
+    font-family: Clarendon;
+    src: url("./Clarendon_Regular.otf") format("opentype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+    font-family: Clarendon;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 400;
+}
+
+.bottom_title {
+    text-transform: uppercase;
+}
+
+.days {
+    color: whitesmoke;
+}
